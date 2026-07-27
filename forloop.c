@@ -1,13 +1,13 @@
 #include <stdio.h>
-#include <stdbool.h>
 
 int main() {
-    int i;
+    int i = 0;
 
-    for (i = 0; i <= 50; i++){
-        if (i % 2 == 1) {
-            printf("%d\n", i);
+    while (i <= 100) {
+        if (i % 3 == 0) {
+            printf("%d", i);
         }
+        i++;
     }
 
     return 0;
