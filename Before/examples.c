@@ -50,8 +50,6 @@ int main () {
     int i, sum;
     scanf("%d", &i);
 
-    while
-
     return 0;
 }
 // -----------------------------
