@@ -11,5 +11,8 @@ int main() {
     printf("ptr = %d\n", *ptr);
     printf("ptrr = %d\n", **ptrr);
 
+    **ptrr = 20;
+    printf("%d", num);
+
     return 0;
 }
